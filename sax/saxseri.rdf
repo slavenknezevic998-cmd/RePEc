@@ -1,0 +1,21 @@
+Template-type: ReDIF-Series 1.0
+Name: Military Studies: Journal for Strategy, Technology and Defense Sciences
+Provider-Name: Society for Ancient Philosophy, Cosmology, Religion, Anthropology and Astrobiology (SAPCRAA)
+Provider-Homepage: https://sapcraa.com
+Maintainer-Name: Slaven Knežević
+Maintainer-Email: admin@sapcraa.com
+Type: ReDIF-Article
+Order-Homepage: https://sapcraa.com/journals/military-studies
+ISSN: 3126-3674
+Handle: RePEc:sax:milstd
+
+Template-type: ReDIF-Series 1.0
+Name: Critical Reflections: Journal for Philosophy and Social Sciences
+Provider-Name: Society for Ancient Philosophy, Cosmology, Religion, Anthropology and Astrobiology (SAPCRAA)
+Provider-Homepage: https://sapcraa.com
+Maintainer-Name: Slaven Knežević
+Maintainer-Email: admin@sapcraa.com
+Type: ReDIF-Article
+Order-Homepage: https://sapcraa.com/journals/critical-reflections
+ISSN: 3126-3887
+Handle: RePEc:sax:critrf
